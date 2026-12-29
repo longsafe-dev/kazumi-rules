@@ -1,20 +1,49 @@
-# kazumi-rules
+# KazumiRules
+Kazumi的规则托管仓库，欢迎贡献 ^•ﻌ•^
 
-映巢动漫端（Kazumi 2.4.9 定制）自建规则仓库。
+## Contributing Guidelines 贡献指南
 
-- `index.json`：规则目录（客户端启动时先拉这个）
-- `<源名>.json`：每条规则本体，文件名必须与 `name` 字段一致
+- 仅提交或更新规则文件（*.json）
+  > Only submit or update rule files (*.json)
+- 请勿手动修改 `index.json` 和 `README.md`
+  > DO NOT manually modify `index.json` or `README.md`
+- 这些文件会在您的 PR 被合并后自动更新
+  > These files will be automatically updated after your PR is merged
 
-客户端默认仓库地址：
+| API Level | Kazumi Version   | Post Support*     | Referer Support | Legacy Parser Support†   | HLS Ad Filtering |
+|-----------|------------------|-------------------|-----------------|--------------------------|------------------|
+| 1         | >= 1.0.0         | ❌                |❌              | ❌                      | ❌               |
+| 2         | >= 1.3.0         | ✅                |❌              | ❌                      | ❌               |
+| 3         | >= 1.3.6         | ✅                |✅              | ✅                      | ❌               |
+| 4         | >= 1.6.8         | ✅                |✅              | ✅                      | ❌               |
+| 5         | >= 1.9.3         | ✅                |✅              | ✅                      | ✅               |
 
-```
-https://raw.githubusercontent.com/longsafe-dev/kazumi-rules/main/
-```
+### Feature Descriptions:
 
-## 改规则
+**Post Support***: Available from API Level 2 and above.  
+  This feature allows the use of POST requests instead of GET for querying search results, enabling more flexible data transmission. For example, see the implementation in mandao.json.
 
-1. 改对应 `<源名>.json`
-2. 同时把 `index.json` 里那一条的 `version` 加一点（如 1.1 → 1.2），客户端才会提示更新
-3. 提交到 `main`
+**Legacy Parser Support**†: Available from API Level 3 and above.  
+  This feature introduces a legacy parser using an iframe src-based approach, which can outperform the common JavaScript hook-based parser in certain scenarios. It’s particularly useful for cases like xfdm.json.
 
-本机可用 `动漫端\工具\发布规则仓库.ps1 -GitHub` 自动完成生成与推送。
+**HLS Ad Filtering**: Available from API Level 5 and above.  
+  Filters advertisements in HLS manifests before playback, reducing ad segments without impacting main content delivery.
+
+## Available Rules
+
+| Name | Version | Last Update |
+|------|---------|-------------|
+| 7sefun | 1.3 | 2026-08-10 |
+| AGE | 1.6 | 2026-10-28 |
+| cyfz | 1.1 | 2026-12-14 |
+| dalvdm | 1.2 | 2026-10-15 |
+| DM84 | 1.5 | 2026-12-13 |
+| Fantuan | 3.0 | 2026-12-14 |
+| giriGiriLove | 2.7 | 2026-11-13 |
+| LMM | 2.7 | 2026-12-13 |
+| lzizy | 1.0.2 | 2026-12-21 |
+| mifun | 1.1 | 2026-12-20 |
+| moonci | 1.1 | 2026-10-19 |
+| mutefun | 1.6 | 2026-10-31 |
+| xzh | 1.0 | 2026-12-07 |
+| zakoway | 1.2 | 2026-12-14 |

@@ -1,4 +1,5 @@
 {
+  "deprecated": true,
   "api": "8",
   "type": "anime",
   "name": "huazidm",
@@ -17,7 +18,6 @@
   "searchResult": "",
   "chapterRoads": "",
   "chapterResult": "",
-  "referer": "",
   "searchMode": "api",
   "chapterMode": "api",
   "searchApiConfig": {

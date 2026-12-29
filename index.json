@@ -5,7 +5,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288400
+    "lastUpdate": 1786362131000
   },
   {
     "name": "AGE",
@@ -13,15 +13,15 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288398
+    "lastUpdate": 1793200411000
   },
   {
-    "name": "bnl",
-    "version": "1.0",
+    "name": "cyfz",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288394
+    "lastUpdate": 1797219464000
   },
   {
     "name": "dalvdm",
@@ -29,15 +29,23 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288399
+    "lastUpdate": 1792049112000
   },
   {
     "name": "DM84",
-    "version": "1.4",
+    "version": "1.5",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288401
+    "lastUpdate": 1797152170000
+  },
+  {
+    "name": "Fantuan",
+    "version": "3.0",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797221594000
   },
   {
     "name": "giriGiriLove",
@@ -45,39 +53,39 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288396
-  },
-  {
-    "name": "huazidm",
-    "version": "1.0",
-    "useNativePlayer": true,
-    "antiCrawlerEnabled": false,
-    "author": "",
-    "lastUpdate": 1797088288396
+    "lastUpdate": 1794578485000
   },
   {
     "name": "LMM",
-    "version": "2.6",
+    "version": "2.7",
     "useNativePlayer": true,
     "antiCrawlerEnabled": true,
     "author": "",
-    "lastUpdate": 1797088288395
+    "lastUpdate": 1797171907000
   },
   {
-    "name": "mgnacg",
-    "version": "1.2",
+    "name": "lzizy",
+    "version": "1.0.2",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288399
+    "lastUpdate": 1797822113000
+  },
+  {
+    "name": "mifun",
+    "version": "1.1",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797775922000
   },
   {
     "name": "moonci",
-    "version": "1.2",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288398
+    "lastUpdate": 1792401354000
   },
   {
     "name": "mutefun",
@@ -85,7 +93,7 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": true,
     "author": "",
-    "lastUpdate": 1797088288397
+    "lastUpdate": 1793442148000
   },
   {
     "name": "xzh",
@@ -93,6 +101,14 @@
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "",
-    "lastUpdate": 1797088288391
+    "lastUpdate": 1796649647000
+  },
+  {
+    "name": "zakoway",
+    "version": "1.2",
+    "useNativePlayer": true,
+    "antiCrawlerEnabled": false,
+    "author": "",
+    "lastUpdate": 1797180082000
   }
 ]
